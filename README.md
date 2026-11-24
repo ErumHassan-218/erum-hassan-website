@@ -36,7 +36,7 @@ erum-hassan-website/
 ├── styles.css               # CSS styles and responsive design
 ├── script.js                # JavaScript functionality
 ├── Erum_Hassan_Resume.pdf   # Downloadable resume
-├── 1695582544862.jpeg       # Profile photo
+├── profile-photo.jpeg       # Profile photo
 ├── DEPLOYMENT.md            # How to publish the site
 └── README.md                # Project documentation
 ```
